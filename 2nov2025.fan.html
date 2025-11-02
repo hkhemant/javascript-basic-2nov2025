@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .buttongroup > :first-child{
+            border: none;
+            padding: 30px 10px;
+            background-image: url(img/onoff.jpg);
+            background-color: #fff; 
+            width: 150px;
+            background-repeat: no-repeat;
+            background-size: 150px 150px;
+            background-position: 0px -14px;
+
+
+        }
+        .fanbox{
+            background-image:url(./img/fan-blades-png.png);
+            width: 300px;
+            height: 300px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            margin: 100px auto;
+            animation-name: fan;
+            animation-duration: 1s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+            animation-play-state: paused;
+         }
+
+            
+            @keyframes fan {
+                0%{
+                    transform: rotateZ(0deg);
+                }
+                100%{
+                    transform: rotateZ(359deg);
+                
+                }
+            }
+        
+
+    </style>
+    <script>
+        function x(elem){
+            //function body
+            return document.querySelector(elem);
+        }
+        function y(elem2){
+            return  document.getElementById(elem2)
+        }
+
+
+        // function defination
+        function startfan(speed){
+            if(speed == 0){
+                // testing
+                // alert('1')
+                y('fanboxx').style.animationPlayState='paused'
+                x('[onclick="startfan(0)"]').style.backgroundPosition='0px -14px';
+
+            }else if (speed == 1){  
+                // document.getElementById('fanboxx').style.animationPlayState='running'
+                // document.getElementById('fanboxx').style.animationDuration='1s' 
+                x('.fanbox').style.animationDuration='1s'
+                x('#fanboxx').style.animationPlayState='running' 
+                x('[onclick="startfan(0)"]').style.backgroundPosition='0px -74px';
+
+                
+            }else if(speed == 2){
+                // Testing
+                // alert('2')
+                // document.getElementById('fanboxx').style.animationPlayState='running'
+                // document.getElementById('fanboxx').style.animationDuration='0.5s'
+                x('[data-anil="myfanboxx"]').style.animationDuration='0.5s'
+                x('[data-anil="myfanboxx"]').style.animationPlayState='running'
+                x('[onclick="startfan(0)"]').style.backgroundPosition='0px -74px';
+            }else {
+                // testing
+                // alert('3')
+                y('fanboxx').style.animationPlayState ='running'
+                y('fanboxx').style.animationDuration = '0.1s'
+                 x('[onclick="startfan(0)"]').style.backgroundPosition='0px -74px';
+            }
+
+        }
+
+    </script>
+</head>
+<body>
+    <div class="fanbox" id="fanboxx" data-anil="myfanboxx">
+
+    </div>
+    <div style="text-align: center;" class="buttongroup">
+        <button onclick="startfan(0)"></button>
+        <button onclick="startfan(1)">1</button>
+        <button onclick="startfan(2)">2</button>
+        <button onclick="startfan(3)">3</button>
+
+    </div>
+    <script>
+
+    </script>
+</body>
+</html>
