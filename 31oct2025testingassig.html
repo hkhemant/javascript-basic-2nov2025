@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+
+        </style>
+        <script>
+
+        </script>
+    </head>
+    <body>
+        
+        <script>
+            //Function Defination
+            function myFunctionA(x,y){ //x and y are formal arguments/parameter
+                // function body
+                return x+y
+            }
+
+            let result = myFunctionA(10,30)
+
+            console.log(result)
+
+            //function calling
+
+            let r2 = myFunctionA(10, myFunctionA(10,30));
+            console.log(r2)
+
+
+            let r3 = myFunctionA(20,myFunctionA(10, myFunctionA(10,30)))
+            console.log(r3)
+
+
+
+            function a(){
+                return 10;
+            }
+
+            function b(){
+                return 20;
+            }
+            function c(x,y){
+            return x+y;
+            }
+
+            let z = c(a(),b())
+
+            console.log(z)
+        </script>
+    </body>
+</html> 

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+
+        </style>
+        <script>
+
+        </script>
+    </head>
+    <body>
+        
+        <script>
+            
+
+            var student = {
+                name : 'nandan',
+                surname : 'kabra',
+                address : 'jawad',
+                friends : ['anil','ritik','avinash','kiran'],  
+                teachers : [{
+                    "name": " anil Dollar",
+                    "contact": "79645897645"
+                },{
+                    "name": "amit singh",
+                    "contact" : "5775484548"
+                }] // array of object
+            };//js object
+
+            console.log(student.name);
+            console.log(student.surname);
+            console.log(student.address);
+            console.log(student.friends[0]);
+            console.log(student.name+" have "+student.friends.length+" fridens");
+
+            // nadan have 2 teachers
+
+            console.log(student.name + " have " +student.teachers.length+ " teachers");
+
+            // anil Dollar 86435464
+            // amit singh 7463643513.
+
+            for(var i=0; i< student.teachers.length ; i++){
+                console.log(student.teachers[i].name+""+student.teachers[i].contact+" ")
+
+            }
+        </script>
+    </body>
+</html>

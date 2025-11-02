@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+
+        </style>
+        <script>
+
+        </script>
+    </head>
+    <body>
+        
+        <script>
+            //Function Defination
+            function myfunction(x,y){  //x and y ar formal argument/parametrs
+                //function body
+
+
+                // functionmay return something
+                return x+y;
+            }
+
+
+
+            //Function calling
+           let z = myfunction(10,20);  //10 and 20 are actual arguments/oarametrs
+           var a = myfunction(50,60)
+           console.log(z);
+
+        //    alert(a)
+
+
+           var students = ['anil' ,'kiran','avinash','nandan','abhishek']
+           
+           console.log('hello '+students[1]+' how are you')
+
+
+
+           function greet(m){
+            console.log('Hello '+m+' how are you');
+           }
+
+           greet(students[0]);
+
+           /*
+           for(initialization;condition;increment;decrementn){
+
+           }          
+           */
+          for(var i=0;i<=4;i++){
+             greet(students[i]);
+
+          }
+
+
+
+          function greet2(s){
+             for(var i=0;i<=4;i++)
+            console.log('11 Hello '+s[i]+' how are you');
+            
+
+          }
+          greet2(students)
+            
+        </script>
+    </body>
+</html>
