@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            border: ;
+        }
+    </style>
+</head>
+<body>
+    <div class="gp" id="grandparent">
+        Grand parent
+        <div class="p">
+            parent
+            <div class="c c2">
+                child
+                <div class="gc gc2">
+                    grand child
+                </div>
+            </div>
+        </div>
+    </div>
+   
+
+    <script>
+        gc = document.querySelector('div.gc');
+
+        console.log(gc);
+        gc.closest('div.gp').style.border = '1px solid red'
+        gc.closest('.p').style.border = '2px solid blue'
+        gc.closest('.c').style.border = '5px solid green'
+        gc.closest('.gc').style.border = '5px solid yellow'
+
+
+        // console.log(x)
+        var gc;
+
+
+
+
+        var p = document.getElementById('grandparent');
+        console.log(p)
+
+        arr = p.querySelectorAll('.gc');
+        console.log(arr);
+        arr.forEach(function(currentElement,index,arr){
+            currentElement.style.color = 'orange'
+             console.log(currentElement);
+        } )
+
+
+        // p.querySelector('div.gc.gc2').style.color ='orange'
+
+    </script>
+</body>
+</html>
